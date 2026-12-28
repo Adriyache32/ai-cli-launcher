@@ -10,8 +10,8 @@ HOME = Path.home()
 W = os.name == "nt"
 NPX = "npx.cmd" if W else "npx"
 VERSION = "2.19.v"
-GIT_VER_URL = "https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/version.txt"
-GIT_LAUNCHER_URL = "https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/launcher.py"
+GIT_VER_URL = "https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/version.txt"
+GIT_LAUNCHER_URL = "https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/launcher.py"
 
 def _ver_tuple(v):
     return tuple(int(x) for x in v.strip("v").rstrip(".").split(".") if x.isdigit())
@@ -203,7 +203,7 @@ def check_pkg_mgrs(install_cmds):
                 break
     return missing
 
-PKG_BASE = "https://github.com/Adriyache32/AI-Launcher-Pro/releases/download/packages/"
+PKG_BASE = "https://github.com/Adriyache32/ai-cli-launcher/releases/download/packages/"
 
 def detect_package_need():
     if SP.get("ios"):

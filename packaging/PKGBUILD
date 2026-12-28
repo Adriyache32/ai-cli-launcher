@@ -7,12 +7,12 @@ pkgver=2.19.v
 pkgrel=1
 pkgdesc="Menu interactivo con 18 IAs para programar (curses UI)"
 arch=('any')
-url="https://github.com/Adriyache32/AI-Launcher-Pro"
+url="https://github.com/Adriyache32/ai-cli-launcher"
 license=('MIT')
 depends=('python')
 optdepends=('python-curses')
 makedepends=('git')
-source=("git+https://github.com/Adriyache32/AI-Launcher-Pro.git")
+source=("git+https://github.com/Adriyache32/ai-cli-launcher.git")
 sha512sums=('SKIP')
 
 package() {

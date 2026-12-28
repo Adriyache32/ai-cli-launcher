@@ -1,4 +1,6 @@
-# AI-Launcher-Pro 🤖
+# AI CLI Launcher 🤖
+> Antes se llamaba **AI-Launcher-Pro**. Los enlaces antiguos de GitHub redirigen aquí; si tienes un clon local, actualízalo con `git remote set-url origin <nueva URL>`.
+
 
 > Menú interactivo con **19+ IAs** para programar. Multiplataforma (7 versiones), auto-actualizador, local-first.
 
@@ -15,21 +17,15 @@
 
 ```bash
 # Linux / macOS / WSL
-curl -fsSL https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/install.sh | bash
 
 # Windows (PowerShell)
-irm https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/install.ps1 | iex
+git clone https://github.com/Adriyache32/ai-cli-launcher.git; cd ai-cli-launcher; .\run.ps1
 
 # Termux / Android
-pkg install python && curl -fsSL https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/termux-setup.sh | bash
+pkg install python && curl -fsSL https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/termux-setup.sh | bash
 
-# Docker
-docker run -it --rm adriyache32/ai-launcher-pro
 ```
-
-## 📸 Demo
-
-![AI-Launcher-Pro Demo](assets/demo.gif)
 
 ## ⌨️ Uso
 

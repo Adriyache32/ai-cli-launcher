@@ -18,7 +18,7 @@ pkg update -y
 pkg install -y python python-curses git curl
 
 echo "📥 Descargando AI Launcher Pro..."
-curl -fsSL "https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/launcher.py" -o "$PREFIX/bin/ai-launcher.py"
+curl -fsSL "https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/launcher.py" -o "$PREFIX/bin/ai-launcher.py"
 chmod +x "$PREFIX/bin/ai-launcher.py"
 
 cat > "$PREFIX/bin/open-ai" << 'BIN'

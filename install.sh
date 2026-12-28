@@ -22,10 +22,10 @@ mkdir -p "$DEST"
 cd "$DEST"
 
 echo -e "${YELLOW}[1/4]${NC} Descargando AI Launcher..."
-curl -fsSL "https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/launcher.py" -o launcher.py
-curl -fsSL "https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/run.sh" -o run.sh
-curl -fsSL "https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/run.ps1" -o run.ps1
-curl -fsSL "https://raw.githubusercontent.com/Adriyache32/AI-Launcher-Pro/main/run.bat" -o run.bat
+curl -fsSL "https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/launcher.py" -o launcher.py
+curl -fsSL "https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/run.sh" -o run.sh
+curl -fsSL "https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/run.ps1" -o run.ps1
+curl -fsSL "https://raw.githubusercontent.com/Adriyache32/ai-cli-launcher/main/run.bat" -o run.bat
 chmod +x launcher.py run.sh 2>/dev/null
 
 echo -e "${YELLOW}[2/4]${NC} Creando comando open-ai..."

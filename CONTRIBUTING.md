@@ -2,7 +2,7 @@
 
 ## Desarrollo
 ```bash
-git clone https://github.com/Adriyache32/AI-Launcher-Pro.git
+git clone https://github.com/Adriyache32/ai-cli-launcher.git
 cd AI-Launcher-Pro
 python launcher.py
 ```
